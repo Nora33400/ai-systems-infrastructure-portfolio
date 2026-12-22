@@ -1,0 +1,23 @@
+test_accept_requires_evidence (test_aione_core.CoreTests.test_accept_requires_evidence) ... ok
+test_bounded_text (test_aione_core.CoreTests.test_bounded_text) ... ok
+test_cross_criterion_evidence (test_aione_core.CoreTests.test_cross_criterion_evidence) ... ok
+test_cross_project_evidence (test_aione_core.CoreTests.test_cross_project_evidence) ... ok
+test_demo (test_aione_core.CoreTests.test_demo) ... ok
+test_external_disabled_even_complete (test_aione_core.CoreTests.test_external_disabled_even_complete) ... ok
+test_history_preserved (test_aione_core.CoreTests.test_history_preserved) ... ok
+test_initial (test_aione_core.CoreTests.test_initial) ... ok
+test_invalid_digest (test_aione_core.CoreTests.test_invalid_digest) ... ok
+test_invalid_key (test_aione_core.CoreTests.test_invalid_key) ... ok
+test_invalid_project (test_aione_core.CoreTests.test_invalid_project) ... ok
+test_later_phase_cannot_skip_p0 (test_aione_core.CoreTests.test_later_phase_cannot_skip_p0) ... ok
+test_p0 (test_aione_core.CoreTests.test_p0) ... ok
+test_p1 (test_aione_core.CoreTests.test_p1) ... ok
+test_p2_feedback (test_aione_core.CoreTests.test_p2_feedback) ... ok
+test_persistence (test_aione_core.CoreTests.test_persistence) ... ok
+test_revision_invalidates (test_aione_core.CoreTests.test_revision_invalidates) ... ok
+test_revocation (test_aione_core.CoreTests.test_revocation) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.034s
+
+OK
