@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "initial_gate": "P0_REVIEW",
+  "after_mock_p0": "P1_REVIEW",
+  "after_revision": "P0_REVIEW",
+  "external_actions_enabled": false
+}
