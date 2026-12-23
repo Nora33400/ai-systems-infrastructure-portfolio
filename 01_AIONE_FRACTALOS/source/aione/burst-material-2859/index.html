@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIONE — Material Explorer</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;color:#eee9fa;background:#161625}
+body{max-width:680px;margin:2rem auto;padding:0 1rem} h1{font-size:1.55rem;font-weight:600}
+section{background:#24243a;border:1px solid #49445d;border-radius:20px;padding:1rem}
+svg{width:100%;height:auto;display:block} label{display:block;margin:1rem 0}
+input[type=range]{width:100%;accent-color:#b6a4ed} small{color:#c8bfdc}
+</style>
+<h1>EXONET · Material Explorer 2859</h1>
+<p>Catalogue fictif de 413 entités numériques. Aucune propriété physique réelle.</p>
+<section><svg id="view" viewBox="-1.8 -1.8 3.6 3.6" role="img" aria-label="Réseau fractal"></svg>
+<p id="stats" aria-live="polite"></p>
+<label>Couches <input id="layers" type="range" min="1" max="4" value="4"></label>
+<label>Échelle <input id="scale" type="range" min=".2" max=".6" step=".01" value=".4"></label>
+<label>Rotation <input id="angle" type="range" min="0" max="360" value="128"></label>
+<label><input id="links" type="checkbox" checked> Connexions</label>
+<small>Visualisation locale · pas de réseau externe ni de contrôle matériel.</small></section>
+<script type="module">
+import {catalog,geometry} from "./core.mjs";
+const el = id => document.getElementById(id);
+const view = el("view"), ns = "http://www.w3.org/2000/svg";
+function element(tag,attrs) { const e=document.createElementNS(ns,tag); for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v); return e; }
+function draw(){
+ const nodes=geometry({layers:+el("layers").value,scale:+el("scale").value,angle:+el("angle").value});
+ view.replaceChildren();
+ for(const n of nodes){
+  if(el("links").checked && n.parent!==null){const p=nodes[n.parent];view.append(element("line",{x1:p.x,y1:p.y,x2:n.x,y2:n.y,stroke:"#a99ad6","stroke-opacity":".28","stroke-width":".008"}));}
+  view.append(element("circle",{cx:n.x,cy:n.y,r:Math.max(.018,n.radius*.18),fill:"#c9b9f1","fill-opacity":".7"}));
+ }
+ el("stats").textContent=nodes.length+" nœuds · "+catalog().length+" entités fictives";
+}
+for(const id of ["layers","scale","angle","links"])el(id).addEventListener("input",draw);
+draw();
+</script></html>
