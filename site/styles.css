@@ -41,3 +41,6 @@ strong{color:var(--text)}
 @media(max-width:900px){.hero-layout{grid-template-columns:1fr}.hero-panel{min-height:310px;max-width:560px}.catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.spotlight{grid-template-columns:1fr}.spotlight-visual{min-height:160px}.spotlight-visual strong{font-size:90px}.spotlight-copy{padding:23px}.catalogue-grid{grid-template-columns:1fr}.section-gap{padding-top:25px}.hero-new{padding-top:60px}.hero-panel{min-height:320px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Carte de compétences étendue : affichage continu et lisibilité */
+.skill-card{display:flex;flex-direction:column;min-height:255px}.skill-card h3{margin-top:13px}.skill-card p{flex:0 0 auto}.skill-card a,.skill-card .unverified{font-size:13px;margin-top:auto}.skill-card .skill-id{font-size:11px;letter-spacing:.03em;line-height:1.55}.skill-confidence{font-size:12px!important;color:#c2dfe5;margin:0 0 15px}.unverified{color:var(--mute);font-style:italic}
