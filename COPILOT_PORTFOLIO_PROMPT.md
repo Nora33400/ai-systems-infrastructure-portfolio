@@ -16,7 +16,7 @@ Le site comprend des sections :
 
 ## Charte de crédibilité
 
-Lis **README.md**, **PORTFOLIO_INDEX.md**, **EVIDENCE_MATRIX.md**, **CLAIM_EVIDENCE_MAP.md**, **AUTHORSHIP_AND_AI_ASSISTANCE.md**, **FINAL_PUBLICATION_AUDIT.md**, ainsi que `site/data.js` avant tout changement. Ne fabrique aucun nombre de tests, diplôme, emploi, certification, titre scientifique ou démonstration. Les projets déjà attestés par code/tests gardent leurs limitations exactes. Les idées discutées mais non publiquement vérifiées doivent porter un marqueur « conceptuel » ou « à documenter » ; ne publie pas de retranscriptions privées sans accord.
+Lis **README.md**, **PORTFOLIO_INDEX.md**, **EVIDENCE_MATRIX.md**, **CLAIM_EVIDENCE_MAP.md**, **AUTHORSHIP_AND_AI_ASSISTANCE.md**, **FINAL_PUBLICATION_AUDIT.md**, **COMPETENCE_CARTOGRAPHIE_2026.md**, ainsi que `site/data.js` avant tout changement. Ne fabrique aucun nombre de tests, diplôme, emploi, certification, titre scientifique ou démonstration. Les projets déjà attestés par code/tests gardent leurs limitations exactes. Les idées discutées mais non publiquement vérifiées doivent porter un marqueur « conceptuel » ou « à documenter » ; ne publie pas de retranscriptions privées sans accord.
 
 Concernant l'estimation des compétences : explicite qu'il s'agit d'une **appréciation non certifiante assistée par IA**, fondée sur des traces de travail et limitée aux projets personnels. Échelle possible :
 1/5 découverte ; 2/5 pratique guidée ; 3/5 autonomie sur projets personnels ; 4/5 maîtrise évaluée en contexte de travail ; 5/5 expertise reconnue par des tiers.
@@ -53,3 +53,9 @@ Le workflow `.github/workflows/portfolio-pages.yml` déploie le dossier `site/` 
 5. Livrer un diff lisible, une synthèse des validations et une PR prête à relire.
 
 **Exigence non négociable : présenter un excellent niveau de soin et de transparence, sans auto-certification professionnelle par IA.**
+
+## Identifiants de compétences et entrepreneuriat
+
+Maintenir les 15 identifiants documentés dans `COMPETENCE_CARTOGRAPHIE_2026.md` : `DEV-PY`, `SYS-OS`, `AI-LLM`, `NET-INFRA`, `SEC-CTRL`, `MATH-MOD`, `PHYS-SIM`, `PHI-CRIT`, `MUS-MAO`, `ART-TEXT`, `IDEATION`, `RD-EXP`, `PROJ-ORG`, `COM-ADAPT`, `LEARN-AUTO`. Une compétence possède **un niveau contextualisé, une confiance, une observation et si disponible une preuve**. Conserver la distinction entre autoévaluation historique et estimation IA actuelle, ainsi qu'entre savoir théorique, preuve d'implémentation et expérience salariée/indépendante.
+
+Des démarches d'autoentrepreneuriat ont été **explorées** : ne jamais les présenter comme immatriculation, chiffre d'affaires, statut actif, clientèle ou expérience professionnelle rémunérée, à défaut de justificatifs publics et autorisation expresse. Ne pas publier des détails des conversations privées.
