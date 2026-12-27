@@ -12,7 +12,7 @@ Site statique pour GitHub Pages, sans cookies, sans API privée et sans dépenda
 
 ## Sources et limites
 
-Le catalogue est alimenté par l'instantané `data.js`, basé sur `EVIDENCE_MATRIX.md` au moment de la publication. La provenance et l'assistance IA sont documentées dans `AUTHORSHIP_AND_AI_ASSISTANCE.md`. P4 est un niveau de preuve technique, pas un certificat professionnel. Le score de compétence de 1 à 5 est une estimation éditoriale contextualisée, pas un diplôme ou une qualification réglementée.
+La page de compétences s'appuie sur le référentiel [COMPETENCE_CARTOGRAPHIE_2026.md](../COMPETENCE_CARTOGRAPHIE_2026.md), et garde les autoévaluations déclarées distinctes des niveaux contextualisés.\n\nLe catalogue est alimenté par l'instantané `data.js`, basé sur `EVIDENCE_MATRIX.md` au moment de la publication. La provenance et l'assistance IA sont documentées dans `AUTHORSHIP_AND_AI_ASSISTANCE.md`. P4 est un niveau de preuve technique, pas un certificat professionnel. Le score de compétence de 1 à 5 est une estimation éditoriale contextualisée, pas un diplôme ou une qualification réglementée.
 
 ## Activation GitHub Pages
 
